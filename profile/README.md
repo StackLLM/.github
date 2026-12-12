@@ -32,28 +32,45 @@ StackLLM is an independent software organisation based in Morocco. It brings tog
     <th align="left" width="30%">Status</th>
   </tr>
   <tr>
-    <td valign="top"><b>MySalary</b><br><sub>Personal finance</sub></td>
-    <td valign="top">A personal finance assistant built around the salary: what is left today, this week and this month, and when each savings goal will be reached.</td>
-    <td valign="top"><img src="https://raw.githubusercontent.com/StackLLM/.github/main/profile/assets/status-built.svg" alt="Built · preparing production" height="32"></td>
+    <td valign="top"><b>LucidNews</b><br><sub>Tech watch · Newsletter</sub></td>
+    <td valign="top">A tech watch and IT newsletter that filters out the noise and labels how reliable each story is, in English and French.</td>
+    <td valign="top"><img src="https://raw.githubusercontent.com/StackLLM/.github/main/profile/assets/status-operational.svg" alt="Operational · not hosted yet" height="32"></td>
   </tr>
   <tr>
-    <td valign="top"><b>LucidNews</b><br><sub>Tech watch · Newsletter</sub></td>
-    <td valign="top">A tech watch and IT newsletter that filters out the noise and labels how reliable each story is.</td>
+    <td valign="top"><b>ShopSnap</b><br><sub>Commerce · Visuals</sub></td>
+    <td valign="top">A local web page that saves photos and videos from Instagram and Facebook pages in original quality, so online shops can build their library of product visuals.</td>
+    <td valign="top"><img src="https://raw.githubusercontent.com/StackLLM/.github/main/profile/assets/status-operational.svg" alt="Operational · not hosted yet" height="32"></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>IT Hub</b><br><sub>IT operations</sub></td>
+    <td valign="top">A control plane for an IT team, built on the open-source Paperclip: project status, team activity, AI and IT costs, app health and access vault in one place.</td>
+    <td valign="top"><img src="https://raw.githubusercontent.com/StackLLM/.github/main/profile/assets/status-operational.svg" alt="Operational · not hosted yet" height="32"></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>MySalary</b><br><sub>Personal finance</sub></td>
+    <td valign="top">A personal finance assistant built around the salary: what is left today, this week and this month, and when each savings goal will be reached.</td>
     <td valign="top"><img src="https://raw.githubusercontent.com/StackLLM/.github/main/profile/assets/status-building.svg" alt="In development" height="32"></td>
   </tr>
   <tr>
-    <td valign="top"><b>E-commerce Platform</b><br><sub>Commerce · Automation</sub></td>
-    <td valign="top">A full-stack e-commerce platform with automation built in, not added on top.</td>
-    <td valign="top"><img src="https://raw.githubusercontent.com/StackLLM/.github/main/profile/assets/status-next.svg" alt="Next in line" height="32"></td>
+    <td valign="top"><b>Job-Get</b><br><sub>Job search</sub></td>
+    <td valign="top">A job-search assistant built on the open-source JobOps: job boards in one screen, a CV tailored to each offer, LinkedIn contacts and application tracking.</td>
+    <td valign="top"><img src="https://raw.githubusercontent.com/StackLLM/.github/main/profile/assets/status-building.svg" alt="In development" height="32"></td>
   </tr>
   <tr>
-    <td valign="top"><b>Teaching Platform</b><br><sub>Education · E-learning</sub></td>
-    <td valign="top">An e-learning platform for primary, middle and high school students.</td>
-    <td valign="top"><img src="https://raw.githubusercontent.com/StackLLM/.github/main/profile/assets/status-next.svg" alt="Next in line" height="32"></td>
+    <td valign="top"><b>TeachMe</b><br><sub>Education · E-learning</sub></td>
+    <td valign="top">An e-learning platform that follows the official Moroccan school curriculum, starting with primary school.</td>
+    <td valign="top"><img src="https://raw.githubusercontent.com/StackLLM/.github/main/profile/assets/status-building.svg" alt="In development" height="32"></td>
   </tr>
 </table>
 
-> **Honest by default.** No product is available in production yet, and there are no launch dates. Source repositories are private for now; public documentation and changelogs are published per product as they are ready.
+> **Honest by default.** No product is online yet, and there are no launch dates. The operational ones run today and will go online once hosted. Source repositories are private; a demo of any product is available on request.
+
+## Delivered for clients
+
+Custom-built websites for small businesses. Hosting on Cloudflare is in progress; live addresses will be added here.
+
+- **H MODE** — showcase site, online shop and admin for a premium clothing reseller in Casablanca.
+- **Linda Pet Services** — showcase site and content manager for a pet shop and grooming salon.
 
 ## Work with us
 
