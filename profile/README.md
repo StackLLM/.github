@@ -52,8 +52,8 @@ StackLLM is an independent software organisation based in Morocco. It brings tog
     <td valign="top"><img src="https://raw.githubusercontent.com/StackLLM/.github/main/profile/assets/status-building.svg" alt="In development" height="32"></td>
   </tr>
   <tr>
-    <td valign="top"><b>Job-Get</b><br><sub>Job search</sub></td>
-    <td valign="top">A job-search assistant built on the open-source JobOps: job boards in one screen, a CV tailored to each offer, LinkedIn contacts and application tracking.</td>
+    <td valign="top"><b>LinkedAI</b><br><sub>Job search</sub></td>
+    <td valign="top">A SaaS job-search platform built on the open-source JobOps: job boards in one screen, a CV tailored to each offer, LinkedIn contacts and application tracking.</td>
     <td valign="top"><img src="https://raw.githubusercontent.com/StackLLM/.github/main/profile/assets/status-building.svg" alt="In development" height="32"></td>
   </tr>
   <tr>
