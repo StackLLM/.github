@@ -48,7 +48,7 @@ StackLLM is the digital services company I founded in Casablanca and run part-ti
   </tr>
   <tr>
     <td valign="top"><b>MySalary</b><br><sub>Personal finance</sub></td>
-    <td valign="top">A personal finance assistant built around the salary: what is left today, this week and this month, and when each savings goal will be reached.</td>
+    <td valign="top">A budgeting application built around the pay cycle: what is left today, this week and this month, and when each savings goal will be reached.</td>
     <td valign="top"><img src="https://raw.githubusercontent.com/StackLLM/.github/main/profile/assets/status-building.svg" alt="In development" height="32"></td>
   </tr>
   <tr>
