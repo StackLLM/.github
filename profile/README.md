@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/StackLLM/.github/main/profile/assets/banner.svg" alt="StackLLM — Software crafted for real work." width="100%">
 </p>
 
-StackLLM is an independent software organisation based in Morocco. It brings together the products I design and build myself, separate from the work I delivered for the companies I worked for.
+StackLLM is the digital services company I founded in Casablanca and run part-time. I design, build and deploy SaaS solutions, web applications and AI tools, for businesses and for my own products.
 
 ## Approach
 
@@ -42,7 +42,7 @@ StackLLM is an independent software organisation based in Morocco. It brings tog
     <td valign="top"><img src="https://raw.githubusercontent.com/StackLLM/.github/main/profile/assets/status-operational.svg" alt="Operational · not hosted yet" height="32"></td>
   </tr>
   <tr>
-    <td valign="top"><b>IT Hub</b><br><sub>IT operations</sub></td>
+    <td valign="top"><b>PaperclipIT</b><br><sub>IT operations</sub></td>
     <td valign="top">A control plane for an IT team, built on the open-source Paperclip: project status, team activity, AI and IT costs, app health and access vault in one place.</td>
     <td valign="top"><img src="https://raw.githubusercontent.com/StackLLM/.github/main/profile/assets/status-operational.svg" alt="Operational · not hosted yet" height="32"></td>
   </tr>
@@ -52,7 +52,7 @@ StackLLM is an independent software organisation based in Morocco. It brings tog
     <td valign="top"><img src="https://raw.githubusercontent.com/StackLLM/.github/main/profile/assets/status-building.svg" alt="In development" height="32"></td>
   </tr>
   <tr>
-    <td valign="top"><b>LinkedAI</b><br><sub>Job search</sub></td>
+    <td valign="top"><b>Job-Get</b><br><sub>Job search</sub></td>
     <td valign="top">A SaaS job-search platform built on the open-source JobOps: job boards in one screen, a CV tailored to each offer, LinkedIn contacts and application tracking.</td>
     <td valign="top"><img src="https://raw.githubusercontent.com/StackLLM/.github/main/profile/assets/status-building.svg" alt="In development" height="32"></td>
   </tr>
@@ -60,6 +60,11 @@ StackLLM is an independent software organisation based in Morocco. It brings tog
     <td valign="top"><b>TeachMe</b><br><sub>Education · E-learning</sub></td>
     <td valign="top">An e-learning platform that follows the official Moroccan school curriculum, starting with primary school.</td>
     <td valign="top"><img src="https://raw.githubusercontent.com/StackLLM/.github/main/profile/assets/status-building.svg" alt="In development" height="32"></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>StackLLM Skills</b><br><sub>Developer tools</sub></td>
+    <td valign="top">A library of 18 skills for Claude Code: frontend, quality and production, documentation and career.</td>
+    <td valign="top"><img src="https://raw.githubusercontent.com/StackLLM/.github/main/profile/assets/status-available.svg" alt="Available" height="32"></td>
   </tr>
 </table>
 
@@ -72,7 +77,7 @@ Custom-built websites for small businesses. Hosting on Cloudflare is in progress
 - **H MODE** — showcase site, online shop and admin for a premium clothing reseller in Casablanca.
 - **Linda Pet Services** — showcase site and content manager for a pet shop and grooming salon.
 
-## Work with us
+## Work with me
 
 To talk about a custom project or a collaboration:
 
@@ -81,6 +86,6 @@ To talk about a custom project or a collaboration:
 
 ## Founder
 
-[Oussama Al Mouallim El Kanouni](https://github.com/oussamaalmouallim) — Cloud Solutions & AI Automation Engineer.
+[Oussama Al Mouallim El Kanouni](https://github.com/oussamaalmouallim) — Full-Stack & DevOps Engineer · AI & LLM. Founder of StackLLM, part-time.
 
 <p align="center"><sub>© 2026 StackLLM · Casablanca, Morocco</sub></p>
